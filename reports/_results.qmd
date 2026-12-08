@@ -1,0 +1,5 @@
+![Body mass against flipper length for the test data, with the fitted regression line.](../results/figures/fit.png){#fig-fit width=70%}
+
+On the test data, the fitted line in @fig-fit has an $R^2$ of `{python} round(r2, 2)`,
+and its predictions are off by about `{python} round(rmse)` g (root mean squared error).
+The figure was made with matplotlib [@hunter2007].

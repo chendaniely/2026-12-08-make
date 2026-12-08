@@ -1,0 +1,2 @@
+We ask whether a penguin's flipper length predicts its body mass,
+using the Palmer penguins data [@gorman2014; @horst2020].

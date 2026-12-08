@@ -1,0 +1,2 @@
+Flipper length alone predicts body mass well (@sec-results),
+but the species in @tbl-species may differ, so a next model could add species.

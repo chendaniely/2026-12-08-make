@@ -1,0 +1,3 @@
+We fit a linear regression of body mass on flipper length
+to the training data in @sec-data with scikit-learn [@pedregosa2011],
+and scored it on the test data.

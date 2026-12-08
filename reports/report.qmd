@@ -1,0 +1,48 @@
+---
+title: "Predicting penguin body mass from flipper length"
+author: "DSCI 522"
+format:
+  html:
+    toc: true
+number-sections: true
+bibliography: references.bib
+execute:
+  echo: false
+---
+
+```{python}
+# read what the scripts saved: the report computes nothing itself
+import pandas as pd
+
+species_counts = pd.read_csv("../results/tables/species_counts.csv")
+metrics = pd.read_csv("../results/tables/model_metrics.csv")
+n_train = species_counts["count"].sum()
+n_test = metrics["n_test"][0]
+r2 = metrics["r2"][0]
+rmse = metrics["rmse"][0]
+```
+
+# Introduction {#sec-intro}
+
+{{< include _intro.qmd >}}
+
+# Data {#sec-data}
+
+{{< include _data.qmd >}}
+
+# Methods {#sec-methods}
+
+{{< include _methods.qmd >}}
+
+# Results {#sec-results}
+
+{{< include _results.qmd >}}
+
+# Discussion {#sec-discussion}
+
+{{< include _discussion.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

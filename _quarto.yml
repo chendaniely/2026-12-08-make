@@ -1,0 +1,9 @@
+project:
+  # otherwise README.md renders too
+  render:
+    - reports/*.qmd
+
+format:
+  html:
+    # packs the figures from results/ into the HTML file, for GitHub Pages
+    embed-resources: true

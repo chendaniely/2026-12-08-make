@@ -1,0 +1,9 @@
+We dropped penguins with missing values using pandas [@mckinney2010],
+then split the rest at random:
+`{python} n_train` penguins to fit the model and `{python} n_test` to test it.
+
+```{python}
+#| label: tbl-species
+#| tbl-cap: "Number of penguins of each species in the training data."
+species_counts
+```
