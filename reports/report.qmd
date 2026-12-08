@@ -10,6 +10,8 @@ execute:
   echo: false
 ---
 
+here's a change at the end
+
 ```{python}
 # read what the scripts saved: the report computes nothing itself
 import pandas as pd
@@ -21,6 +23,7 @@ n_test = metrics["n_test"][0]
 r2 = metrics["r2"][0]
 rmse = metrics["rmse"][0]
 ```
+
 
 # Introduction {#sec-intro}
 

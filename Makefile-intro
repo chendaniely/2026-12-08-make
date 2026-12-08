@@ -1,0 +1,34 @@
+# Makefile-intro
+# DSCI 522, lecture 7, 2026-12-08
+#
+# The warm-up examples from the start of class, kept apart from the main
+# Makefile so the two don't fight over the same target names (all, clean).
+#
+# Plain `make` only reads a file called Makefile (or makefile, GNUmakefile).
+# To run a target from this file instead, name the file with -f (or --file):
+#
+#   make -f Makefile-intro all       make raw.txt, then upper.txt
+#   make -f Makefile-intro yell      print YELLING
+#   make -f Makefile-intro clean     delete raw.txt and upper.txt
+#
+# The -f has to come back on every make call made from inside a recipe too,
+# as in `all` below: a bare `make raw.txt` there would read the main Makefile.
+
+.PHONY: yell all
+
+all:
+	make -f Makefile-intro raw.txt
+	make -f Makefile-intro upper.txt
+
+raw.txt:
+	echo "daniel eric julia" > raw.txt
+
+upper.txt: raw.txt
+	tr a-z A-Z < raw.txt > upper.txt
+
+.PHONY: yell
+yell:
+	echo "YELLING"
+
+clean:
+	rm -rf raw.txt upper.txt
